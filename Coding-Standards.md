@@ -15,3 +15,7 @@ Variables should been named using lower [camelCase](https://en.wikipedia.org/wik
 Object definitions have been named using upper CamelCase, which is sometimes otherwise known as PascalCase. This means that the first character will always be an upper case letter. The _ prefix should generally not be used 
 
 Constants should generally be named using UPPER_CASE, using _ as the word delimiter.
+
+### Coding Style
+
+All code that is submitted as a [Pull Request](https://help.github.com/articles/using-pull-requests/) should be passed through [JSHint](http://jshint.com/).
